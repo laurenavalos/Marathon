@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Marathon.MainPage" Title="Marathon App">
+    <StackLayout Padding="10, 20">
+        <Label Text="Race Results" FontSize="Large" />
+        <ListView x:Name="lstResults" />
+        <Picker ItemDisplayBinding="{Binding race_name}" x:Name="RacePicker" Title="Select Race" BackgroundColor="Silver" HorizontalTextAlignment="Center" SelectedIndexChanged="RacePicker_OnSelectedIndexChanged" />
+            
+        
+    </StackLayout>
+
+</ContentPage>

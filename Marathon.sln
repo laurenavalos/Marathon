@@ -1,0 +1,16 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Marathon", "Marathon\Marathon.csproj", "{746663E3-0212-422F-B465-D7B461BE1B5B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{746663E3-0212-422F-B465-D7B461BE1B5B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{746663E3-0212-422F-B465-D7B461BE1B5B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{746663E3-0212-422F-B465-D7B461BE1B5B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{746663E3-0212-422F-B465-D7B461BE1B5B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
